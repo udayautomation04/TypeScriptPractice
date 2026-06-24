@@ -1,0 +1,1 @@
+function combination (a: number, b:number):number;
